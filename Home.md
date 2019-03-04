@@ -12,3 +12,7 @@ Feb 17, 2019 -
 2. [https://www.youtube.com/watch?v=9RfU6KGNkfE](https://www.youtube.com/watch?v=9RfU6KGNkfE)
 
 3. [Installing reactJS on Windows](https://www.youtube.com/watch?v=3FKMOxz05Tg)
+
+4. [How to code a form in React](https://www.youtube.com/watch?v=qH4pJISKeoI)
+
+5. [React Material Design Form](https://www.youtube.com/watch?v=FDzF2nHUexQ)
